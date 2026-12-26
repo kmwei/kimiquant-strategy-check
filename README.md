@@ -2,7 +2,9 @@
 
 在本地按行检查 QMT、miniQMT、PTrade 和聚宽 Python 策略。支持 Windows 拖放和命令行。无需接入券商账号。
 
-[下载 Windows 版](https://github.com/kmwei/kimiquant-strategy-check/releases/latest) · [图文使用说明与排错案例](https://www.kimiquant.cn/tools/strategy-check?utm_source=github&utm_medium=readme&utm_campaign=strategy-check)
+[浏览器直接检查](https://www.kimiquant.cn/tools/strategy-check?utm_source=github&utm_medium=readme&utm_campaign=strategy-check) · [下载 Windows 版](https://github.com/kmwei/kimiquant-strategy-check/releases/latest)
+
+浏览器版使用 Pyodide 在本地运行同一套检查规则。无需登录，点「载入示例」即可看到三条提示。支持粘贴代码或拖入文件，源码不上传。
 
 ## 快速开始
 
